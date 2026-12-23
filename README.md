@@ -98,23 +98,23 @@ python -m pytest -v
 
 **Pipeline réussi**
 
-![Jobs test et deploy réussis](docs/pipeline-succes.png)
+![Jobs test et deploy réussis](pipeline-succes.png)
 
 **Régression volontaire : le déploiement est bloqué**
 
 Le taux de TVA a été passé de 19 % à 18 % : 3 tests ont échoué et le déploiement a été ignoré.
 
-![Test en échec et déploiement ignoré](docs/pipeline-echec.png)
+![Test en échec et déploiement ignoré](pipeline-echec.png)
 
 **Documentation Swagger**
 
-![Routes de l'API](docs/swagger.png)
+![Routes de l'API](swagger.png)
 
 **Auto-réparation Kubernetes**
 
 Après suppression d'un pod, Kubernetes en recrée un automatiquement.
 
-![Recréation d'un pod](docs/kubernetes-auto-reparation.png)
+![Recréation d'un pod](kubernetes-auto-reparation.png)
 
 ## 🗂️ Structure
 
