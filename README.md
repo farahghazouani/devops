@@ -127,13 +127,6 @@ Dockerfile
 docker-compose.yml
 ```
 
-## 🛣️ Limites et améliorations
-
-- Remplacer le mot de passe de démonstration de `docker-compose.yml` par des secrets.
-- Exécuter le conteneur avec un utilisateur non root.
-- Ajouter `resources.requests` et activer `metrics-server` pour l'autoscaling.
-- Utiliser une base partagée sur Kubernetes : chaque pod a actuellement sa propre base SQLite.
-- Remplacer le déploiement simulé par un déploiement réel via un registre d'images.
 
 ---
 
